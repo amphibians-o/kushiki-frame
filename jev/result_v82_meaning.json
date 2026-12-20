@@ -1,0 +1,27 @@
+{
+ "model": "jev-1.14.0",
+ "answers": {
+  "thesis_scope": {
+   "type": "noul",
+   "noul": 0.83
+  },
+  "meaning_ok": {
+   "type": "noul",
+   "noul": 0.73
+  },
+  "cloud": {
+   "type": "noul",
+   "noul": 0.8
+  }
+ },
+ "usage": {
+  "input_tokens": 932,
+  "output_tokens": 55
+ },
+ "_meta": {
+  "latency_s": 0.4,
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "questions": 3,
+  "request_chars": 2052
+ }
+}

@@ -1,0 +1,6 @@
+name = "kushiki"
+version = "0.1.0"
+defaultTargets = ["Kushiki"]
+
+[[lean_lib]]
+name = "Kushiki"

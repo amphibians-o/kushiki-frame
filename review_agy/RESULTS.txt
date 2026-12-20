@@ -1,0 +1,207 @@
+P1  SIC-POVM (色=空 at the matrix level): rho <-> p
+  [OK] rho recovered from p: max|err| = 8.882e-16
+  [OK] sum_x M_x = I (POVM): max|err| = 0.000e+00
+  [OK] SIC overlaps: Tr Pi_i Pi_j = 1 (i=j), 1/3 (i!=j)
+P2  gauge orbit (空 = the part no pointer fragment can see)
+  [OK] pointer (Z) statistics identical: ['0.750000', '0.250000']
+  [OK] X-coherence differs: 0.600 (unobservable for Z-records)
+P3  sharing of the pointer form: I(S:F_l)/H(S), theta=1.0, c=0.5403, m=9, H(S)=1.0000 bit
+    l=0  I(S:F_l)/H(S) = -0.00000
+    l=1  I(S:F_l)/H(S) =  0.77778
+    l=2  I(S:F_l)/H(S) =  0.93775
+    l=3  I(S:F_l)/H(S) =  0.98243
+    l=4  I(S:F_l)/H(S) =  0.99628
+    l=5  I(S:F_l)/H(S) =  1.00372
+    l=6  I(S:F_l)/H(S) =  1.01757
+    l=7  I(S:F_l)/H(S) =  1.06225
+    l=8  I(S:F_l)/H(S) =  1.22222
+    l=9  I(S:F_l)/H(S) =  2.00000
+    delta=5%: l*=3, R_delta=m/l*=3.00 | delta=1%: l*=4, R=2.25
+  [OK] l*=3 is the first ell with I/H >= 0.95 (value 0.9824)
+  [OK] plateau value 1 (=H(S)) over l=4..6
+  [OK] full environment purifies S: I/H = 2.000000 = 2
+    max accessible X-coherence (nuclear norm of off block): 3.63e-03 6.72e-03 1.24e-02 2.30e-02 4.26e-02 7.89e-02 1.46e-01 2.70e-01 5.00e-01
+  [OK] l=1..m: signal = 0.5*c^(m-l) exactly (formula matched to 1e-12)
+  [OK] one fragment sees X at 3.63e-03 vs pointer signal O(0.5); full E at 0.500
+  [OK] Tr rho_S X = c^m = 0.00392 = residual unshareable coherence
+P4  pooling of independent fragments -> one shared form
+    single-fragment error p_e = 0.07926;  D(1/2||p_e) = -ln c = 0.61563 nats;  e^(-mD) = c^m
+    m=  1: P(wrong)=7.926e-02  P(tie)=0.000e+00  P(fail)=7.926e-02  c^m=5.403e-01
+    m=  4: P(wrong)=1.874e-03  P(tie)=3.196e-02  P(fail)=3.383e-02  c^m=8.522e-02
+    m=  9: P(wrong)=3.002e-04  P(tie)=0.000e+00  P(fail)=3.002e-04  c^m=3.924e-03
+    m= 25: P(wrong)=1.015e-08  P(tie)=0.000e+00  P(fail)=1.015e-08  c^m=2.070e-07
+    m= 81: P(wrong)=6.191e-24  P(tie)=0.000e+00  P(fail)=6.191e-24  c^m=2.206e-22
+  [OK] Chernoff: P(no correct majority) <= exp(-m D(1/2||p_e)) = c^m for m=1,4,9,25,81
+  [OK] pooling failure decays strongly in m
+    disjoint observers 4|5: P(4-block tie)=0.0320;  agree (both right or both wrong)=0.9619
+  [OK] two disjoint observers agree on the shared form with prob 0.962 (ties counted separately)
+P5  spectral dimension from the consensus kernel (heat kernel, integer lattice Z^d)
+    d=1: N(mu) 200..1800 -> 29..85   d_s = 0.9951
+  [OK] d_s=0.995 recovers d=1 within 5%
+    d=2: N(mu) 200..1800 -> 633..5649   d_s = 1.9965
+  [OK] d_s=1.996 recovers d=2 within 5%
+    d=3: N(mu) 200..1800 -> 11837..319741   d_s = 2.9996
+  [OK] d_s=3.000 recovers d=3 within 5%
+    resolution law: N_cells = #{n in Z^d : |n|^2 <= mD}  vs  v_d (mD)^(d/2)   [t=1 units]
+    d=1 m= 4 mD= 2.46: N_cells=   3   v_d(mD)^(d/2)=   3.14   ratio=0.96
+    d=1 m= 9 mD= 5.54: N_cells=   5   v_d(mD)^(d/2)=   4.71   ratio=1.06
+    d=1 m=25 mD=15.39: N_cells=   7   v_d(mD)^(d/2)=   7.85   ratio=0.89
+  [OK] d=1: lattice count matches Weyl volume within 20% at m=25
+    d=2 m= 4 mD= 2.46: N_cells=   9   v_d(mD)^(d/2)=   7.74   ratio=1.16
+    d=2 m= 9 mD= 5.54: N_cells=  21   v_d(mD)^(d/2)=  17.41   ratio=1.21
+    d=2 m=25 mD=15.39: N_cells=  45   v_d(mD)^(d/2)=  48.35   ratio=0.93
+  [OK] d=2: lattice count matches Weyl volume within 20% at m=25
+    d=3 m= 4 mD= 2.46: N_cells=  19   v_d(mD)^(d/2)=  16.19   ratio=1.17
+    d=3 m= 9 mD= 5.54: N_cells=  57   v_d(mD)^(d/2)=  54.63   ratio=1.04
+    d=3 m=25 mD=15.39: N_cells= 251   v_d(mD)^(d/2)= 252.91   ratio=0.99
+  [OK] d=3: lattice count matches Weyl volume within 20% at m=25
+P6  arrow: the unshareable part decays monotonically in record count
+    |rho_01| after k fragments: 0.4000 0.2161 0.1168 0.0631 0.0341 0.0184 0.0100 0.0054 0.0029 0.0016
+  [OK] monotone non-increasing in k
+P7  observer-free criterion: repeatable readout is projective (finite dim) -> abelian
+    P(same outcome on re-measurement): Z-projective=1.000000, trine POVM=0.666667, SIC POVM=0.500000
+  [OK] projective Z: self-reproduction = 1 exactly
+  [OK] trine POVM (2/3) and SIC (1/2) fail self-reproduction -> cannot host a repeatable observer
+  [OK] both are valid POVMs (sum = I)
+  [OK] general t=0.5: P(same)=0.625000 equals (1+t^2)/2 * tr(rho) = 0.625000
+P8  two forms that cannot both be self-reproduced collapse to the formless state I/2
+    (D_X o D_Z)^3(rho) = [[(0.5+0j), 0j], [0j, (0.5+0j)]]  purity = 0.500000 (= 1/d = 0.5: maximally mixed)
+  [OK] alternating readout converges to I/2 in one round
+    dim(Fix D_Z cap Fix D_X) = 1  (only proportional to I)  singular values = [1.414, 1.0, 1.0, 0.0]
+  [OK] no information-carrying state is a fixed point of both Z- and X-readout
+P9  factorization is not an input: pointer algebra = commutant of the interaction
+    dim {A on S : [A x I, Z_S x X_E] = 0} = 2  (span I, Z),  sv = [2.828, 2.828, 0.0, 0.0]
+  [OK] pointer algebra {I,Z} is read off from H alone; no observer named
+P10 self-readout fixed point: belief iteration lands on the most probable form
+    n= 1: b(pointer right)=0.92073549  residual 1-b=7.926e-02  (p_e/(1-p_e))^n=8.609e-02
+    n= 2: b(pointer right)=0.99264333  residual 1-b=7.357e-03  (p_e/(1-p_e))^n=7.411e-03
+    n= 3: b(pointer right)=0.99936239  residual 1-b=6.376e-04  (p_e/(1-p_e))^n=6.380e-04
+    n= 5: b(pointer right)=0.99999527  residual 1-b=4.728e-06  (p_e/(1-p_e))^n=4.728e-06
+    n= 8: b(pointer right)=1.00000000  residual 1-b=3.017e-09  (p_e/(1-p_e))^n=3.017e-09
+    n=12: b(pointer right)=1.00000000  residual 1-b=1.656e-13  (p_e/(1-p_e))^n=1.657e-13
+  [OK] fixed point of the self-update = delta on the most probable form
+P11 closed form for the redundancy curve (Theorem 5.2), deficit law (Thm 5.3), overlap identity (Thm 5.4)
+  [OK] closed form I = H_d(c^m)+H_d(c^l)-H_d(c^(m-l)) for d=2, m=9, th=1.0: max|num-formula|=5.13e-14
+  [OK] closed form I = H_d(c^m)+H_d(c^l)-H_d(c^(m-l)) for d=3, m=4, th=1.0: max|num-formula|=3.55e-15
+  [OK] closed form I = H_d(c^m)+H_d(c^l)-H_d(c^(m-l)) for d=3, m=3, th=0.7: max|num-formula|=8.88e-16
+  [OK] th=1.0: D(1/2||p_e)=0.615626 = -ln c=0.615626
+  [OK] th=0.7: D(1/2||p_e)=0.268086 = -ln c=0.268086
+  [OK] th=0.3: D(1/2||p_e)=0.045692 = -ln c=0.045692
+  [OK] pooled overlap c^9 = 0.003924 equals exp(-mD) at m=9, D=-ln c
+    d=2 m=9 l=3: delta exact=0.017586  quadratic+cubic=0.017511  rel=+0.004
+  [OK] deficit expansion (quadratic+cubic) within 10% for d=2,m=9,l=3
+    d=2 m=9 l=4: delta exact=0.003726  quadratic+cubic=0.003721  rel=+0.002
+  [OK] deficit expansion (quadratic+cubic) within 10% for d=2,m=9,l=4
+    d=3 m=6 l=2: delta exact=0.066777  quadratic+cubic=0.064159  rel=+0.039
+  [OK] deficit expansion (quadratic+cubic) within 10% for d=3,m=6,l=2
+    d=3 m=6 l=3: delta exact=0.000559  quadratic+cubic=0.000559  rel=+0.000
+  [OK] deficit expansion (quadratic+cubic) within 10% for d=3,m=6,l=3
+    d=4 m=8 l=2: delta exact=0.079939  quadratic+cubic=0.073663  rel=+0.079
+  [OK] deficit expansion (quadratic+cubic) within 10% for d=4,m=8,l=2
+    d=4 m=8 l=3: delta exact=0.022537  quadratic+cubic=0.021921  rel=+0.027
+  [OK] deficit expansion (quadratic+cubic) within 10% for d=4,m=8,l=3
+    grid d in {2,3,4}, delta in {0.1,0.05,0.01,0.002}, m in {9..400} (72 points): |l* - l_c| <= 1 in 72/72
+  [OK] threshold law |l* - l_c| <= 1 on 72 grid points
+    counterexample to 'l* = ceil(l_c)': d=3, m=100, delta=0.075 -> l_c=2.027, l*=2 (ceil would be 3)
+  [OK] ceiling rule l* = ceil(l_c) is FALSE in general (documented counterexample)
+    d=2: sup_R |N(R)-v_d R^d| / R^(d-1) = 0.95
+  [OK] d=2: lattice count error is O(R^(d-1)) with small constant
+    d=3: sup_R |N(R)-v_d R^d| / R^(d-1) = 0.69
+  [OK] d=3: lattice count error is O(R^(d-1)) with small constant
+P12 Gaussian pooling (Thm 5.8), resolution duality (Thm 5.9), discord (Lem 5.10)
+  [OK] continuous Gaussian: G_t(x,y)^m = G_(t/m)(x,y) for m=2 (max dev 5.6e-17)
+  [OK] continuous Gaussian: G_t(x,y)^m = G_(t/m)(x,y) for m=3 (max dev 1.1e-16)
+  [OK] continuous Gaussian: G_t(x,y)^m = G_(t/m)(x,y) for m=5 (max dev 2.2e-16)
+  [OK] torus kernel G has diagonal 1 and is PSD
+  [OK] eig(G^m) = (N/Z_m) e^(-(t/m)(2 pi n)^2), m=1: rel dev 3.7e-16
+  [OK] mode count m=1: 17 = 2 floor(...)+1
+  [OK] eig(G^m) = (N/Z_m) e^(-(t/m)(2 pi n)^2), m=4: rel dev 7.4e-16
+  [OK] mode count m=4: 35 = 2 floor(...)+1
+  [OK] eig(G^m) = (N/Z_m) e^(-(t/m)(2 pi n)^2), m=9: rel dev 1.7e-15
+  [OK] mode count m=9: 51 = 2 floor(...)+1
+    2-D m=1: count=261, lattice formula=261
+  [OK] 2-D mode count m=1 within 4 of lattice formula
+    2-D m=4: count=899, lattice formula=895
+  [OK] 2-D mode count m=4 within 4 of lattice formula
+    2-D m=9: count=1024, lattice formula=1024
+  [OK] 2-D mode count m=9 within 4 of lattice formula
+    eps= 1e-02: mode= 11 packing= 3 product= 33.0  limit 1/(2 pi t)=39.8
+    eps= 1e-03: mode= 13 packing= 3 product= 39.0  limit 1/(2 pi t)=39.8
+    eps= 1e-04: mode= 15 packing= 2 product= 30.0  limit 1/(2 pi t)=39.8
+    eps= 1e-06: mode= 19 packing= 2 product= 38.0  limit 1/(2 pi t)=39.8
+    eps= 1e-08: mode= 21 packing= 1 product= 21.0  limit 1/(2 pi t)=39.8
+  [OK] mode x packing stays within 60% of the eps-independent limit 1/(2 pi t)
+    conv deviation t=0.004, m=2: 1.1e-13
+  [OK] m-fold convolution of discrete Gaussians is Gaussian to 1.1e-13 (m=2)
+    conv deviation t=0.004, m=3: 4.4e-16
+  [OK] m-fold convolution of discrete Gaussians is Gaussian to 4.4e-16 (m=3)
+    conv deviation t=0.004, m=4: 3.3e-16
+  [OK] m-fold convolution of discrete Gaussians is Gaussian to 3.3e-16 (m=4)
+    conv deviation t=0.004, m=9: 3.3e-16
+  [OK] m-fold convolution of discrete Gaussians is Gaussian to 3.3e-16 (m=9)
+  [OK] discord d=2,m=9,l=1: numeric 0.000027 = H_d(c^m)-H_d(c^(m-l)) 0.000027
+  [OK] discord d=2,m=9,l=2: numeric 0.000119 = H_d(c^m)-H_d(c^(m-l)) 0.000119
+  [OK] discord d=2,m=9,l=3: numeric 0.000435 = H_d(c^m)-H_d(c^(m-l)) 0.000435
+  [OK] discord d=2,m=9,l=4: numeric 0.001519 = H_d(c^m)-H_d(c^(m-l)) 0.001519
+  [OK] discord d=2,m=9,l=5: numeric 0.005234 = H_d(c^m)-H_d(c^(m-l)) 0.005234
+  [OK] discord d=2,m=9,l=6: numeric 0.018010 = H_d(c^m)-H_d(c^(m-l)) 0.018010
+  [OK] discord d=2,m=9,l=7: numeric 0.062367 = H_d(c^m)-H_d(c^(m-l)) 0.062367
+  [OK] discord d=2,m=9,l=8: numeric 0.222241 = H_d(c^m)-H_d(c^(m-l)) 0.222241
+  [OK] discord d=3,m=4,l=1: numeric 0.024179 = H_d(c^m)-H_d(c^(m-l)) 0.024179
+  [OK] discord d=3,m=4,l=2: numeric 0.104954 = H_d(c^m)-H_d(c^(m-l)) 0.104954
+  [OK] discord d=3,m=4,l=3: numeric 0.379231 = H_d(c^m)-H_d(c^(m-l)) 0.379231
+  [OK] discord d=3,m=3,l=1: numeric 0.190250 = H_d(c^m)-H_d(c^(m-l)) 0.190250
+  [OK] discord d=3,m=3,l=2: numeric 0.534509 = H_d(c^m)-H_d(c^(m-l)) 0.534509
+    discord direction d=2,m=9,l=1: I=0.777775; D(F1|S)=I-H(F1)=2.69e-05; grid max J (F1 measurement)=0.6003 -> D(S|F1) <= 0.1775
+  [OK] discord direction: D(S|F1) <= 0.1775 (projective grid upper bound) vs D(F1|S) = 2.7e-5
+P13 resolution 1-form: cutoff and scope change (Thm 5.11)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=1, eps=1e-02)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=1, eps=1e-04)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=1, eps=1e-06)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=2, eps=1e-02)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=2, eps=1e-04)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=2, eps=1e-06)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=4, eps=1e-02)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=4, eps=1e-04)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=4, eps=1e-06)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=9, eps=1e-02)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=9, eps=1e-04)
+  [OK] surviving mode set = {n : t(2 pi n)^2 <= z} (m=9, eps=1e-06)
+  [OK] N = v_1 (z/(4 pi^2 t))^(1/2) up to 5.62e-02
+  [OK] fixed threshold: exponent d ln N / d ln m = 0.488 (d/2 = 0.5)
+  [OK] exact transport eps(m) = (N/Z_m) e^(-z0/m) keeps N = 11 (D=1.0)
+  [OK] naive u -> u/m drifts: counts [11, 13, 17, 23, 33, 43]
+  [OK] exact transport eps(m) = (N/Z_m) e^(-z0/m) keeps N = 11 (D=2.0)
+  [OK] naive u -> u/m drifts: counts [11, 15, 17, 23, 35, 43]
+    value frame u=mD: local exponent d ln N / d ln m = 0.779 (asymptote d = 1)
+  [OK] value frame local exponent in (0.7, 0.95), asymptote 1
+P14 cutoff rule = section v(m); apparent dimension d_s^app = d (1 + d ln v / d ln m)
+  [OK] section v=3: slope 0.490 vs d/2 (1+alpha) = 0.50 (counts [9, 13, 17, 27])
+  [OK] section v=10: slope 0.511 vs d/2 (1+alpha) = 0.50 (counts [15, 23, 31, 47])
+  [OK] section v=2m: slope 1.008 vs d/2 (1+alpha) = 1.00 (counts [7, 15, 29, 65])
+  [OK] section v=2 sqrt m: slope 0.774 vs d/2 (1+alpha) = 0.75 (counts [7, 11, 21, 37])
+  [OK] section v=2/sqrt m: slope 0.281 vs d/2 (1+alpha) = 0.25 (counts [7, 9, 11, 13])
+  [OK] section v=10/m: slope 0.000 vs d/2 (1+alpha) = 0.00 (counts [15, 15, 15, 15])
+  [OK] absolute threshold v = 1 + a_m: slope 0.402 (formula (d/2)(1 - (d/2)/v) ~ 0.43; counts [11, 15, 19, 27])
+  [OK] value rule v = 0.5 m + a_m: slope 0.651, asymptote 1 = d_s^app 2d (counts [9, 15, 21, 39])
+  [OK] d=2 relative section v=1.0: slope 0.986 vs d/2 = 1 (counts [21, 37, 81, 177])
+  [OK] d=2 relative section v=3.0: slope 0.997 vs d/2 = 1 (counts [61, 121, 241, 545])
+P15 interaction model: controlled displacement of m bosonic fragments, alpha_x = kappa*x
+  [OK] m=1, dx=1: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=1, dx=2: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=1, dx=3: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=2, dx=1: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=2, dx=2: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=2, dx=3: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=3, dx=1: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=3, dx=2: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] m=3, dx=3: pooled kernel exp(-m kappa^2 dx^2/2) = G_(t/m)(dx) with t=1/(2kappa^2)
+  [OK] D_pair(dx=1) = -ln<alpha_0|alpha_dx> = kappa^2 dx^2/2 = 0.08
+  [OK] D_pair(dx=2) = -ln<alpha_0|alpha_dx> = kappa^2 dx^2/2 = 0.32
+  [OK] D_pair(dx=3) = -ln<alpha_0|alpha_dx> = kappa^2 dx^2/2 = 0.72
+  [OK] per-pair evidence is NOT common in this model: [0.08000000000000002, 0.32000000000000006, 0.7200000000000002]
+P16 degenerate ends: z -> 0 gives N = 1; z -> infinity saturates at N^d
+  [OK] z = 0: N = 1 (one cell, no geometry)
+  [OK] z -> infinity: N = 128 = N^d = 128 (saturation, no coarse geometry)
+
+FAILED: 0

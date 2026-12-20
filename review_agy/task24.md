@@ -1,0 +1,1 @@
+Confirm only (Japanese <= 250 chars): read paper.md (v7.3) title + abstract + Plain description here. Fixes: 'repeatable Lüders readout' restored; 'observer is defined as ... — the factorisation stays an input'; 'in the Weyl window'; 'v(m) := ln(λ_max/ε)', '0<η<1', '2d asymptotically'; Lean 'a few 2×2 instances'; Plain description added. 判定 A or B + remaining items.

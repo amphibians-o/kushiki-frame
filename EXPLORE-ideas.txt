@@ -1,0 +1,19 @@
+==============================================================================
+Idea A (1-D): K1 = heat-correlation kernel at time t (diag 1); pooling of m fragments = K1 ** m (entrywise)
+K1: diag=1.000000  min eig=-5.63e-15  trace(N)=128.0
+eig check: max |eig(K1) - (N/Z) e^{-t k^2}| = 1.07e-14
+m=1: max rel dev eig vs Gaussian(t/m) = 3.71e-16 ; count(lam>=1e-4)=17 ; lattice formula=2*sqrt(m ln((N/Zm)/eps)/(4pi^2 t))+1=17
+m=4: max rel dev eig vs Gaussian(t/m) = 7.43e-16 ; count(lam>=1e-4)=35 ; lattice formula=2*sqrt(m ln((N/Zm)/eps)/(4pi^2 t))+1=35
+m=9: max rel dev eig vs Gaussian(t/m) = 1.67e-15 ; count(lam>=1e-4)=51 ; lattice formula=2*sqrt(m ln((N/Zm)/eps)/(4pi^2 t))+1=51
+==============================================================================
+Idea A (2-D): K2 = kron(K1, K1); pooled = kron(K1**m, K1**m)
+m=1: count(lam>=1e-4)=261 ; lattice formula with R^2=83.3 gives 261
+m=4: count(lam>=1e-4)=899 ; lattice formula with R^2=298.0 gives 895
+m=9: count(lam>=1e-4)=1024 ; lattice formula with R^2=624.6 gives 1024
+==============================================================================
+Idea B: mode count vs packing count, same heat kernel (1-D, t=0.004), same eps
+eps= 1e-02: mode count=  11 (grows)   packing number=   3 (shrinks)
+eps= 1e-03: mode count=  13 (grows)   packing number=   3 (shrinks)
+eps= 1e-04: mode count=  15 (grows)   packing number=   2 (shrinks)
+eps= 1e-06: mode count=  19 (grows)   packing number=   2 (shrinks)
+eps= 1e-08: mode count=  21 (grows)   packing number=   1 (shrinks)

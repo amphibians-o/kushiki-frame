@@ -1,0 +1,1 @@
+Confirm only (Japanese <= 200 chars): read paper.md v8.1 here. Fixes: Cor 5.6 now cites Thm 5.8 (t→t/m) + units note (4π² convention vs 5.12(iii)); D-form labelled NOT a specialization; §1 table / §5.6 Falsifiability / §10.7 now in η; v8 table adds 5.10; authors added for 6 citations. 判定 A/B + remaining items.

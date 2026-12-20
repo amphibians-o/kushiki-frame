@@ -1,0 +1,31 @@
+{
+ "model": "jev-1.14.0",
+ "answers": {
+  "thm58ii": {
+   "type": "noul",
+   "noul": 0.64
+  },
+  "thm59": {
+   "type": "noul",
+   "noul": 0.63
+  },
+  "lem510": {
+   "type": "noul",
+   "noul": 0.87
+  },
+  "honest": {
+   "type": "noul",
+   "noul": 0.8
+  }
+ },
+ "usage": {
+  "input_tokens": 1438,
+  "output_tokens": 79
+ },
+ "_meta": {
+  "latency_s": 5.84,
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "questions": 4,
+  "request_chars": 2608
+ }
+}

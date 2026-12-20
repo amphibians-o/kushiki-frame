@@ -1,0 +1,23 @@
+{
+ "model": "jev-1.14.0",
+ "answers": {
+  "fork": {
+   "type": "noul",
+   "noul": 0.83
+  },
+  "deriv": {
+   "type": "noul",
+   "noul": 0.75
+  }
+ },
+ "usage": {
+  "input_tokens": 942,
+  "output_tokens": 37
+ },
+ "_meta": {
+  "latency_s": 1.41,
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "questions": 2,
+  "request_chars": 1594
+ }
+}

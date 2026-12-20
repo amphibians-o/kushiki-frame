@@ -1,0 +1,23 @@
+⚠ [3/5] Built Kushiki (3.0s)
+warning: Kushiki.lean:140:23: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true] at h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kushiki.lean:189:33: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [belief, ih, ipow, Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kushiki.lean:189:48: This simp argument is unused:
+  Int.mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [belief, ih, ipow, Int.mul_assoc, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (5 jobs).

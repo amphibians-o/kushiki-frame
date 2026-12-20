@@ -1,0 +1,1 @@
+Confirm only (<=120 chars, Japanese): read paper.md here. Fixes: 0.488 fitted vs derivative formula 0.480 at m=1 (consistent within fit spread); §5.10(ii) notes eigenvalue change via exponent t->t/m AND normalisation N^d/Z_m; abstract 'cutoff prescription still to be chosen'; §5.6 'Update (v4-v5)'. 判定 A or B + any remaining item.

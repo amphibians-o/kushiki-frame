@@ -1,0 +1,44 @@
+{
+ "model": "jev-1.14.0",
+ "answers": {
+  "best": {
+   "type": "choice",
+   "choice": "(1) プーリング→熱核",
+   "confidence": 1.0,
+   "probabilities": {
+    "(1) プーリング→熱核": 1.0,
+    "(2) εの二重性": 0.0,
+    "(3) レート歪み": 0.0,
+    "(4) 量子マルコフ連鎖": 0.0,
+    "(5) 半群と冗長度": 0.0,
+    "(6) discord": 0.0
+   }
+  },
+  "feasible": {
+   "type": "noul",
+   "noul": 0.48
+  },
+  "biggest_gap": {
+   "type": "choice",
+   "choice": "(c) 固有値カットオフ",
+   "confidence": 0.31,
+   "probabilities": {
+    "(a) 熱核型の仮定": 0.17,
+    "(b) 共通のD": 0.08,
+    "(c) 固有値カットオフ": 0.45,
+    "(d) 因子分解": 0.28,
+    "(e) 変分形": 0.02
+   }
+  }
+ },
+ "usage": {
+  "input_tokens": 1699,
+  "output_tokens": 249
+ },
+ "_meta": {
+  "latency_s": 0.35,
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "questions": 3,
+  "request_chars": 3488
+ }
+}

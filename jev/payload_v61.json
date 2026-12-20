@@ -1,0 +1,29 @@
+{
+ "state": "【空色フレーム v6.1】しきい値＝セクション v(m)。見かけの次元 d_s^app = 2 dlnN/dlnm = d(1+dlnv/dlnm)。\n(v=u+a_m、u=ln(1/ε)、a_m=ln(N^d/Z_m)=a_1−(d/2)lnm+O(1))。\n(i) v∝m^α で d(1+α)。(ii) 一定 d_s ⟺ v∝m^{(d_s−d)/d}；d_s^app=d ⟺ v=const（相対深さ、ε=ηλ_max、η∈(0,1)）。\n(iii) 相対深さで N=v_d(m ln(1/η)/(4π²t))^{d/2}（系5.6 の関数形、定数 (4π²)^{-d/2} と ln(1/η)↔D の役割の対応まで）。\n(iv) 値則 v=mD+a_m → d_s^app = d + d(mD−d/2)/v → 2d（漸近）；絶対固定 v=D+a_m → d(1−(d/2)/v)（ドリフト）；輸送 → 0。\n定義域：理想固有値式、v>0、4π²t≪mv≪π²tN²（帯域飽和なし）。数値 107 [OK]。",
+ "questions": {
+  "iv_fix": {
+   "type": "noul",
+   "instructions": "値則の係数 d+d(mD−d/2)/v（2d へ）と絶対固定 d(1−(d/2)/v) は正しい。",
+   "criteria": {
+    "true": "正しい",
+    "false": "誤り"
+   }
+  },
+  "iii_ok": {
+   "type": "noul",
+   "instructions": "(iii) の「系5.6 の関数形（定数 (4π²)^{-d/2} と ln(1/η)↔D を除く）」という留保は妥当（過剰同定なし）。",
+   "criteria": {
+    "true": "妥当",
+    "false": "過大"
+   }
+  },
+  "honest": {
+   "type": "noul",
+   "instructions": "v6.1 の主張（唯一のセクション→η の1変数族、ドリフトの明記）は誇張していない。",
+   "criteria": {
+    "true": "正直",
+    "false": "誇張"
+   }
+  }
+ }
+}

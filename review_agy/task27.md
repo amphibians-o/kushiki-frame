@@ -1,0 +1,1 @@
+Confirm only (Japanese <= 150 chars): read paper.md v7.5 here. Fixes: (a) realised only in Gaussian/line sense (not flat torus); (b) withdrawn from Conjecture 5.7 (incompatible with (a) for L≥3; (b') is a definition); Falsifiability (a) only; §1 table + §9.2 updated. 判定 A/B + remaining.

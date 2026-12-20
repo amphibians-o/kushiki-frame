@@ -1,0 +1,31 @@
+{
+ "model": "jev-1.14.0",
+ "answers": {
+  "i": {
+   "type": "noul",
+   "noul": 0.77
+  },
+  "ii": {
+   "type": "noul",
+   "noul": 0.88
+  },
+  "iv": {
+   "type": "noul",
+   "noul": 0.84
+  },
+  "honest": {
+   "type": "noul",
+   "noul": 0.52
+  }
+ },
+ "usage": {
+  "input_tokens": 1206,
+  "output_tokens": 69
+ },
+ "_meta": {
+  "latency_s": 1.47,
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "questions": 4,
+  "request_chars": 2273
+ }
+}

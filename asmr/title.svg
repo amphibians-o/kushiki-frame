@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#1b2233"/>
+      <stop offset="100%" stop-color="#07090f"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g)"/>
+  <g fill="none" stroke="#3a4a6b" stroke-width="1" opacity="0.35">
+    <circle cx="640" cy="330" r="210"/><circle cx="640" cy="330" r="150"/><circle cx="640" cy="330" r="90"/>
+  </g>
+  <g fill="#7f9ad0" opacity="0.8">
+    <circle cx="640" cy="120" r="3"/><circle cx="840" cy="240" r="2"/><circle cx="430" cy="270" r="2"/>
+    <circle cx="520" cy="430" r="2"/><circle cx="760" cy="450" r="3"/><circle cx="900" cy="380" r="2"/>
+  </g>
+  <text x="640" y="310" text-anchor="middle" font-family="Yu Mincho, Georgia, serif" font-size="54" fill="#e8eefc">色即是空を、確率と行列で</text>
+  <text x="640" y="372" text-anchor="middle" font-family="Yu Gothic, Arial, sans-serif" font-size="24" fill="#9fb3d9">共有される形と、解像度の1形式</text>
+  <text x="640" y="620" text-anchor="middle" font-family="Yu Gothic, Arial, sans-serif" font-size="18" fill="#6f83a8">The Kūshiki Frame — reading a working paper (v8.3), slowly</text>
+</svg>

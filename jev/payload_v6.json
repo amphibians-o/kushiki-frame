@@ -1,0 +1,37 @@
+{
+ "state": "【空色フレーム v6：しきい値を変数に（切断則＝切断のセクション、定理5.12）】\nガウス帯域制限モデル（理想固有値式）。λ_max^{(m)}=N^d/Z_m、しきい値を相対深さ v(m):=ln(λ_max/ε)=u+a_m で書き、切断則をセクション v: m↦v(m) とみなす。1形式より N(m)=v_d(m v/(4π²t))^{d/2}(1+o(1))。見かけの解像度次元 d_s^app:=2 dlnN/dlnm。\n(i) d_s^app = d(1 + dlnv/dlnm)、v∝m^α なら d(1+α)。\n(ii) d_s^app が m によらず一定 d_s ⟺ v∝m^{(d_s−d)/d}。特に d_s^app=d ⟺ v=const（スペクトル上端に対する固定の相対深さ、ε=ηλ_max）。\n(iii) その強制セクションで N=v_d(m ln(1/η)/(4π²t))^{d/2}（系5.6 の形、d_s=d）。\n(iv) 他は別セクション：輸送 v∝1/m→0、値則 v=mD+a_m→2d（漸近）、絶対固定 v=D+a_m→d(1−(d/2)/v)（一定でない）。\n数値（t=0.004,N=128,d=1、m=1,2,4,9 の lnN 対 lnm の傾き）：v=3→0.490、v=10→0.511、v=2m→1.008、v=2√m→0.774、v=2/√m→0.281、v=10/m→0.000、絶対 v=1+a_m→0.402（式 ≈0.43）、値 v=0.5m+a_m→0.651、d=2 相対→0.986/0.997。107 [OK]。",
+ "questions": {
+  "i": {
+   "type": "noul",
+   "instructions": "定理5.12(i) d_s^app = d(1+dlnv/dlnm)、v∝m^α で d(1+α) は正しい。",
+   "criteria": {
+    "true": "正しい",
+    "false": "誤り"
+   }
+  },
+  "ii": {
+   "type": "noul",
+   "instructions": "定理5.12(ii) の強制（一定 d_s ⟺ v∝m^{(d_s−d)/d}、d_s^app=d ⟺ v=const）は正しい。",
+   "criteria": {
+    "true": "正しい",
+    "false": "誤り"
+   }
+  },
+  "iii": {
+   "type": "noul",
+   "instructions": "(iii) の「系5.6 の形」という記述は過剰な同定をしておらず妥当。",
+   "criteria": {
+    "true": "妥当",
+    "false": "過大"
+   }
+  },
+  "honest": {
+   "type": "noul",
+   "instructions": "v6 の主張は誇張していない（固定相対深さが「唯一のスケール不変なセクション」という言い方も含め）。",
+   "criteria": {
+    "true": "正直",
+    "false": "誇張"
+   }
+  }
+ }
+}

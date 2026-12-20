@@ -1,0 +1,1 @@
+判定: **A**（v7指摘の(1)(2)(3)すべて [paper.md](file:///<REPO>/review_agy/paper.md) で修正確認済）。軽微な残件：①§1 Roadmap・§11 v7節の§5.9区分が§5 reading guideと不整合、②§5.6 Falsifiabilityで相対深さ切断＋mD/tと書くがln(1/η)↔D未同定の注記欠落、③S2の[Lean]に2×2限定なし、④冒頭Statusはv7のまま。

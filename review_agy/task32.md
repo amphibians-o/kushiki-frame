@@ -1,0 +1,1 @@
+Confirm only (Japanese <= 200 chars): read paper.md v8.3 here (abstract opening, §1 'Thesis (scoped)', Thm 5.12(iii), §4.4, §8 P16, §10.2, §5.12 domain, roadmaps). 判定 A/B + remaining items.

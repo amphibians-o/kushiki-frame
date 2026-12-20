@@ -1,0 +1,1 @@
+Confirm only (Japanese <= 150 chars): read paper.md here. Fixes: (1) transported row v = z0/m, z = z0; (2) absolute row N = (m(D+a_m))^{d/2} with local exponent annotated (both §5.10 table and §11 v5 line); (3) abstract 'What remains conjectural is ... (Conjecture 5.7 (a)-(b)). All 107 ...' restored. 判定 A or B + remaining items.

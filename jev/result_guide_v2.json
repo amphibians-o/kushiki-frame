@@ -1,0 +1,59 @@
+{
+ "model": "jev-1.14.0",
+ "answers": {
+  "accurate": {
+   "type": "choice",
+   "choice": "一致",
+   "confidence": 0.4,
+   "probabilities": {
+    "一致": 0.6,
+    "一部ずれ": 0.38,
+    "大きくずれる": 0.02
+   }
+  },
+  "clarity": {
+   "type": "choice",
+   "choice": "まあわかる",
+   "confidence": 0.76,
+   "probabilities": {
+    "わかる": 0.13,
+    "まあわかる": 0.84,
+    "わからない": 0.03
+   }
+  },
+  "hype": {
+   "type": "choice",
+   "choice": "適正",
+   "confidence": 0.66,
+   "probabilities": {
+    "適正": 0.77,
+    "やや過大": 0.22,
+    "過大": 0.01
+   }
+  },
+  "qc_fair": {
+   "type": "choice",
+   "choice": "正直",
+   "confidence": 1.0,
+   "probabilities": {
+    "正直": 1.0,
+    "やや甘い": 0.0,
+    "不正確": 0.0
+   }
+  },
+  "useful": {
+   "type": "noul",
+   "noul": 0.77
+  }
+ },
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 202
+ },
+ "_meta": {
+  "latency_s": 0.39,
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "questions": 5,
+  "request_chars": 14042
+ }
+}
